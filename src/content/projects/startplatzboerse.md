@@ -9,6 +9,7 @@ techStack: ["Astro", "Supabase", "PostgreSQL", "Resend", "Vercel", "Tailwind CSS
 seoTitle: "Startplatzbörse – Fullstack Web-App | r³webdesign"
 seoDesc: "Referenz: Startplatzbörse – selbst entwickelte Web-App zum Weitergeben von Startplätzen, mit Login per Code, Dashboard für Inserate und Chat."
 status: "Online"
+order: 2
 category: "Online-Plattform"
 relatedOffer: "webentwicklung"
 biome: "technical"

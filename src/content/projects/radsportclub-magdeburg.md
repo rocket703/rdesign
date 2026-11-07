@@ -7,6 +7,7 @@ techStack: ["HTML5", "CSS3", "JavaScript", "GitHub Pages", "Web3Forms", "Mailtor
 seoTitle: "Radsportclub Magdeburg – Vereinswebseite | r³webdesign"
 seoDesc: "Referenz: Vereinswebseite für den Radsportclub Magdeburg e.V. – Termine, Aktuelles, Mitglied werden und Kontaktformular, schnell und fürs Handy gebaut."
 status: "online"
+order: 5
 category: "Vereinsseite"
 relatedOffer: "webdesign-magdeburg"
 biome: "technical"

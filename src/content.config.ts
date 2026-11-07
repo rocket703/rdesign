@@ -21,6 +21,8 @@ const projects = defineCollection({
     tasks: z.array(z.string()).optional(),
     /** Slug eines Angebots unter /leistungen/ (z. B. „relaunch“) für die interne Verlinkung */
     relatedOffer: z.string().optional(),
+    /** Position in der Projektübersicht (kleiner = weiter vorn); ohne Angabe nach Status und Titel dahinter */
+    order: z.number().optional(),
     /** Projektart für das Band auf der Projektkarte (z. B. „Vereinsseite“) */
     category: z.string().optional(),
     /** Farben und Button-Stil der Projektseite – die Projektkarte wird eine kleine Version davon */

@@ -13,7 +13,11 @@ import {
 
 const publishedProjects = await getPublishedProjects();
 
+// Feste Reihenfolge per `order` (damit ähnlich gefärbte Karten nicht nebeneinander landen),
+// danach Online-Projekte zuerst, dann alphabetisch
 const sortedProjects = [...publishedProjects].sort((a, b) => {
+  const byOrder = (a.data.order ?? Infinity) - (b.data.order ?? Infinity);
+  if (byOrder) return byOrder;
   const onlineFirst = (status: string) => (status.toLowerCase() === 'online' ? 0 : 1);
   const byStatus = onlineFirst(a.data.status) - onlineFirst(b.data.status);
   if (byStatus !== 0) return byStatus;

@@ -9,6 +9,7 @@ techStack: ["Astro", "CMS-Integration", "JavaScript", "SEO", "Mailtory"]
 seoTitle: "Alcartron HiFi – Website für einen HiFi-Fachhändler | r³webdesign"
 seoDesc: "Case Study: Schnelle Website mit Produktkatalog, Kaufanfrage, Hörtermin-Anfrage und eigenem Redaktionssystem für den HiFi-Fachhändler Alcartron HiFi im Taunus."
 status: "online"
+order: 1
 category: "Fachhandel & Katalog"
 biome: "clean"
 relatedOffer: "webdesign-magdeburg"

@@ -100,12 +100,11 @@ const mobileMedia = mobile ? responsiveImage(mobile, 800) : null;
     z-index: 2;
     width: clamp(6.5rem, 24%, 15rem);
     overflow: hidden;
-    border-radius: clamp(1rem, 2.6vw, 2rem);
-    border: clamp(4px, 0.7vw, 8px) solid #020617;
-    background: #020617;
-    box-shadow:
-      0 0 0 1px rgba(255, 255, 255, 0.12),
-      0 24px 50px rgba(0, 0, 0, 0.55);
+    border-radius: clamp(0.85rem, 2.2vw, 1.6rem);
+    /* nur ein feiner Rand statt Geräte-Gehäuse, wie beim Desktop-Bild schwebt es über dem Schatten */
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    background: var(--c-surface);
+    box-shadow: 0 22px 44px -18px rgba(27, 38, 44, 0.45);
     transition: transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 

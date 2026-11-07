@@ -12,6 +12,7 @@ techStack: ["PHP", "PostgreSQL", "JavaScript", "React Native", "Expo", "nginx", 
 seoTitle: "Mailtory & Systory – Plattform für Vereine | r³webdesign"
 seoDesc: "Referenz: Neues Frontend für Mailtory & Systory, die Plattform für Vereine mit Verwaltung, E-Mail und Messenger. Vorher und nachher im Vergleich."
 status: "Redesign läuft"
+order: 8
 category: "Vereinsplattform"
 relatedOffer: "relaunch"
 biome: "technical"

@@ -12,6 +12,7 @@ techStack: ["HTML5", "CSS3", "JavaScript", "GitHub Pages", "Static Site"]
 seoTitle: "Ohrelauf Wolmirstedt – Event-Website | r³webdesign"
 seoDesc: "Referenz: Neue Webseite für den Wolmirstedter Ohrelauf mit Team-Anmeldung, Strecken und Ergebnissen statt Google Sites. Sieh dir an, wie sie entstanden ist."
 status: "online"
+order: 3
 category: "Event-Website"
 biome: "candy"
 relatedOffer: "relaunch"

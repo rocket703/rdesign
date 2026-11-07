@@ -6,6 +6,7 @@ image: "/images/projekt-1.webp"
 techStack: ["HTML5", "CSS3", "JavaScript", "CMS‑Integration", "SEO"]
 seoTitle: "Atelier Haarkunst – Moderne Friseur-Website | r³webdesign"
 seoDesc: "Referenz: Webseite für den Friseursalon Atelier Haarkunst in Magdeburg – selbst pflegbare Preisliste, Leistungen fürs Handy und Galerie."
+order: 6
 category: "Friseur-Website"
 relatedOffer: "webdesign-magdeburg"
 biome: "clean"

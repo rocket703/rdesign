@@ -1,6 +1,6 @@
 ---
 title: "Hamster im Kopf"
-subtitle: "Eigenes Projekt: Website zu meinem Buch über Gedankenkarussell und Alltagsstress – mit Countdown bis zum Erscheinen, Leseprobe, Arbeitsblättern und Pressebereich."
+subtitle: "Website zu meinem eigenen Buch über Gedankenkarussell und Alltagsstress – mit Countdown bis zum Erscheinen, Leseprobe, Arbeitsblättern und Pressebereich."
 customerUrl: "https://hamsterimkopf.de/"
 image: "/images/hamsterimkopf.webp"
 imageMobile: "/images/hamsterimkopf-mobile.webp"
@@ -9,7 +9,8 @@ techStack: ["Astro", "HTML5", "CSS3", "JavaScript", "SEO", "Mailtory"]
 seoTitle: "Hamster im Kopf – Website zum Buch | r³webdesign"
 seoDesc: "Eigenes Projekt: Buch-Website für „Hamster im Kopf“ mit Countdown, Kalender-Eintrag, Leseprobe, Arbeitsblättern und automatischer Umstellung am Erscheinungstag."
 status: "online"
-category: "Eigenes Projekt · Buch-Website"
+order: 4
+category: "Buch-Website"
 relatedOffer: "webdesign-magdeburg"
 biome: "clean"
 tasks:

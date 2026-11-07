@@ -6,6 +6,7 @@ techStack: ["Astro", "HTML5", "CSS3", "JavaScript", "GitHub Pages"]
 seoTitle: "3/4zwööölwe (3viertel12) – Band-Website | r³webdesign"
 seoDesc: "Referenz: Band-Webseite für 3/4zwööölwe (3viertel12) – dunkles Konzert-Design, Galerie für Live-Fotos, Tour-Kalender und Player in Arbeit."
 status: "in arbeit"
+order: 7
 category: "Band-Website"
 relatedOffer: "webdesign-magdeburg"
 biome: "candy"
