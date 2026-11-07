@@ -21,7 +21,10 @@ tasks:
   - "Buch-Cover zum Umdrehen, damit man auch den Klappentext auf der Rückseite lesen kann."
   - "Kontaktformular mit Versand über Mailtory."
   - "SEO mit strukturierten Daten für Buch, Autor und häufige Fragen, dazu eine Kurzfassung für KI-Suchdienste (llms.txt)."
-  - "Dunkle Darstellung, wenn das Gerät darauf eingestellt ist, und Prüfung auf Barrierefreiheit."
+  - "Automatische helle oder dunkle Darstellung: Die Seite erkennt die Einstellung des Geräts und passt alle Farben an, ganz ohne Umschalter."
+  - "Gestaltet nach etablierten Richtlinien für Bedienoberflächen: Bedienflächen mindestens 44 × 44 Pixel, Fließtext ab 17 Pixel, Farben nach Rolle statt fester Werte."
+  - "Rücksicht auf Systemeinstellungen: Bei „Kontrast erhöhen“ wird der Kontrast stärker, bei „Bewegung reduzieren“ bleiben Animationen weg, und Inhalte weichen Kamera-Aussparung und Bildschirmrand aus."
+  - "Prüfung auf Barrierefreiheit."
   - "Hosting auf meinem eigenen Server in Deutschland, ohne Zugriffsprotokolle."
 theme:
   bg: "#f3ede2"
@@ -44,10 +47,13 @@ Weiter unten folgen die Kapitel im Überblick, Übungen, Sätze aus dem Buch, de
 
 Am Erscheinungstag stellt sich die Seite **von selbst um**: Statt „Erscheint am …“ erscheinen dann die Kauf-Buttons zu Thalia und dem BoD-Shop. Niemand muss um Mitternacht etwas umschalten.
 
+Die Seite richtet sich nach dem Gerät, auf dem sie geöffnet wird. Sie **erkennt automatisch, ob hell oder dunkel eingestellt ist**, und zeigt sich dann in warmen Papiertönen oder in dunklem Waldgrün, ohne dass jemand umschalten muss. Gestaltet ist sie nach **etablierten Richtlinien für Bedienoberflächen**, wie sie auch für Apps auf dem Smartphone gelten. Alles, was man antippen kann, ist groß genug für den Daumen, der Text ist gut lesbar groß, und Einstellungen wie „Kontrast erhöhen“ oder „Bewegung reduzieren“ werden berücksichtigt.
+
 ### Was das für Kundenprojekte zeigt
 
 - **Eine Seite, ein Ziel:** Alles führt zu einer Aktion – vor dem Erscheinen Termin merken und reinlesen, danach kaufen.
 - **Termine vorausplanen:** Umstellungen zu einem festen Datum laufen automatisch, ob Buchstart, Produkt-Launch oder Veranstaltung.
+- **Fühlt sich an wie eine App:** Helle und dunkle Darstellung passen sich dem Gerät an, die Bedienung folgt Regeln, die Smartphone-Nutzer schon kennen.
 - **Bei Google gut beschrieben:** Buch, Autor, ISBN und Händler sind für Suchmaschinen sauber ausgezeichnet.
 - **Material für Presse und Leser:** Pressetext, Bilder und Leseprobe liegen bereit, ohne dass man sie per Mail verschicken muss.
 - **Datenschutz und Server in Deutschland:** Die Seite läuft auf meinem eigenen Server, Schriften kommen von der eigenen Domain und es werden keine Zugriffe protokolliert.
