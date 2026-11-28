@@ -218,6 +218,9 @@ const pageDescription =
   // aus dem Markup und posten direkt dorthin, ohne JS auszuführen.
   const FORM_ENDPOINT = ['https://www.systory.de/v1/formulare', 'kontaktformular-r-webdesign-7abcb2', 'einreichen'].join('/');
   const form = document.querySelector('.contact-form');
+  // Zeitfalle: so schnell füllt kein Mensch das Formular aus
+  const MIN_FILL_MS = 3000;
+  const formReadyAt = Date.now();
   const popup = document.getElementById('success-popup');
   const closeBtn = document.getElementById('close-popup');
   const submitBtn = document.querySelector('.submit-button');
@@ -320,8 +323,8 @@ const pageDescription =
       const field = (name) => form.elements.namedItem(name);
 
       try {
-        // Bot hat die Spam-Falle ausgefüllt: Erfolg vortäuschen, nichts senden
-        if (field('website')?.value.trim()) {
+        // Bot hat die Spam-Falle ausgefüllt oder war zu schnell: Erfolg vortäuschen, nichts senden
+        if (field('website')?.value.trim() || Date.now() - formReadyAt < MIN_FILL_MS) {
           form.reset();
           return;
         }
