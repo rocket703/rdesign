@@ -47,7 +47,6 @@ const pageDescription =
 
         <form
           data-contact-email={SITE.email}
-          action="https://www.systory.de/v1/formulare/kontaktformular-r-webdesign-7abcb2/einreichen"
           method="POST"
           class="contact-form"
           novalidate
@@ -215,6 +214,9 @@ const pageDescription =
 </script>
 
 <script>
+  // Endpoint absichtlich nicht im HTML (action): Spam-Bots lesen die Formular-URL
+  // aus dem Markup und posten direkt dorthin, ohne JS auszuführen.
+  const FORM_ENDPOINT = ['https://www.systory.de/v1/formulare', 'kontaktformular-r-webdesign-7abcb2', 'einreichen'].join('/');
   const form = document.querySelector('.contact-form');
   const popup = document.getElementById('success-popup');
   const closeBtn = document.getElementById('close-popup');
@@ -325,7 +327,7 @@ const pageDescription =
         }
 
         // Schlüssel müssen exakt den Feldbezeichnungen im Mailtory-Formular entsprechen
-        const response = await fetch(form.action, {
+        const response = await fetch(FORM_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({
